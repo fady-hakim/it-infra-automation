@@ -1,17 +1,17 @@
 {
   "audit": {
-    "passed": 0,
+    "score": 0,
     "total": 0,
     "failed": 0,
-    "score": 0,
-    "controls": []
+    "controls": [],
+    "passed": 0
   },
-  "generated": "2026-12-13 21:15:05 UTC",
   "alerts": {
-    "medium": 0,
-    "items": [],
-    "total": 0,
     "critical": 0,
-    "high": 0
-  }
+    "total": 0,
+    "items": [],
+    "high": 0,
+    "medium": 0
+  },
+  "generated": "2026-12-15 01:17:58 UTC"
 }
